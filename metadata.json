@@ -1,0 +1,6 @@
+{
+  "name": "Countryballs Theft Combat",
+  "description": "Game hành động 2.5D thế giới mở Countryballs: hóa thân thành Việt Nam giải cứu Lào, không chiến bắn hạ B-52 Mỹ, giúp Ông già Noel Canada phát quà, mua sắm vũ khí và đối đầu truy nã 5 sao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
